@@ -1,0 +1,204 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0%;
+    margin: 0%;
+}
+
+#header{
+    background-color: rgb(155, 237, 240);
+    padding: 15px;
+    margin: 0%;
+    text-align: center;
+}
+
+#container{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;   /* center the menu */
+  align-items: center;
+  list-style: none;          /* remove default bullets */
+  padding: 0;
+  margin: 0;
+  gap: 12px;                 /* spacing between items */
+}
+
+.navbar li {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline; /* underline active page */
+}
+
+.navbar li:nth-child(odd) {
+  color: green; /* makes the ✤ green */
+}
+
+#texte{
+      text-align: center;
+      margin-top: 30px; 
+      color: rgb(162, 239, 129);
+}
+ .im{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+#imgcircle #imgul{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;   /* center the menu */
+  align-items: center;
+  list-style: none; 
+  gap: 22px;
+  text-align: center;
+}
+#imgcircle p{
+    margin-top: 5px;
+}
+#imgcontainer{
+    display: flex;
+    margin: 20px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+.imgcon {
+  text-align: left;
+  margin: 10px;
+  width: 220px; /* keep consistent width */
+}
+
+.product-name {
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* spreads price and heart */
+  margin: 8px 0;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.old-price {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+
+.heart {
+  cursor: pointer;
+}
+
+.imgbutton {
+  width: 100%;
+  padding: 8px;
+  border-radius: 25px;
+  color: white;
+  background-color: black;
+  border: none;
+  cursor: pointer;
+}
+.title h2{
+  width: 10px;
+  height: 10px;
+}
+#decorative {
+ font-family: 'Poppins', sans-serif; /* Modern, clean font */
+  font-size: 40px;
+  font-weight: 700;
+  color: #2e8b57; /* Elegant green */
+  letter-spacing: 4px; /* Adds breathing space */
+
+}
+#footercon{
+  background-color: rgba(234, 198, 165, 0.959);
+  display: flex;
+  justify-content: space-around;
+  height: 300px;
+  
+}
+#footercon ul{
+  list-style: none;
+}
+.footer{
+  margin-top: 50px;
+  
+}
+.footer input{
+  padding: 5px;
+  width: 200px;
+  display: inline;
+  border-color: black;
+  border-radius: 5px;
+  margin: 10px;
+  
+
+}
+.footer  button{
+  padding: 3px;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.newsletter input{
+padding: 5px;
+  width: 200px;
+  display: inline;
+  border-color: black;
+  border-radius: 5px;
+  margin: 10px;
+}
+.newsletter  button{
+  padding: 3px;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.newsletter{
+  margin-top: 50px;
+  
+}
+.social {
+  display: flex;
+  align-items: center;   /* keeps text and icons aligned vertically */
+  margin-top: 15px;
+}
+
+.social span {
+  font-weight: bold;
+  margin-right: 5px;    /* space between "Social" and icons */
+  font-size: x-large;
+}
+
+.icons a {
+  margin: 0 2px;
+  font-size: 10px;       /* adjust icon size */
+  color: #000;           /* icon color */
+  text-decoration: none;
+}
